@@ -1,0 +1,4 @@
+vault-keeper
+*.exe
+*.test
+*.out
